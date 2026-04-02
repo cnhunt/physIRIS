@@ -10,3 +10,4 @@ core
 *.root
 *.png
 *.log
+bin/*
